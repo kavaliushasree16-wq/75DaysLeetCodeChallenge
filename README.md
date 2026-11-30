@@ -279,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0342-power-of-four) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1518-water-bottles](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1518-water-bottles) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0735-asteroid-collision) |
 | [0867-transpose-matrix](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0867-transpose-matrix) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1252-cells-with-odd-values-in-a-matrix) |
+| [1518-water-bottles](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1518-water-bottles) |
 | [1706-where-will-the-ball-fall](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1706-where-will-the-ball-fall) |
 | [1920-build-array-from-permutation](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1929-concatenation-of-array) |
