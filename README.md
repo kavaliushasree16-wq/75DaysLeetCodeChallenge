@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0128-longest-consecutive-sequence) |
+| [0134-gas-station](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0011-container-with-most-water) |
+| [0134-gas-station](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0134-gas-station) |
 | [0763-partition-labels](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0763-partition-labels) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/2078-two-furthest-houses-with-different-colors) |
 ## Dynamic Programming
