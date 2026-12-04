@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0567-permutation-in-string) |
 | [0645-set-mismatch](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0645-set-mismatch) |
+| [0763-partition-labels](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0763-partition-labels) |
 | [0904-fruit-into-baskets](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0904-fruit-into-baskets) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1748-sum-of-unique-elements](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1748-sum-of-unique-elements) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0557-reverse-words-in-a-string-iii](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0567-permutation-in-string) |
 | [0657-robot-return-to-origin](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0657-robot-return-to-origin) |
+| [0763-partition-labels](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0763-partition-labels) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1108-defanging-an-ip-address) |
 | [1544-make-the-string-great](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1544-make-the-string-great) |
@@ -204,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0349-intersection-of-two-arrays) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0567-permutation-in-string) |
+| [0763-partition-labels](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0763-partition-labels) |
 | [0876-middle-of-the-linked-list](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Binary Search
@@ -224,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0011-container-with-most-water) |
+| [0763-partition-labels](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0763-partition-labels) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/2078-two-furthest-houses-with-different-colors) |
 ## Dynamic Programming
 |  |
