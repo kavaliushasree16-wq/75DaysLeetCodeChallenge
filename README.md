@@ -144,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1108-defanging-an-ip-address](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1108-defanging-an-ip-address) |
 | [1544-make-the-string-great](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1544-make-the-string-great) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Divide and Conquer
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0567-permutation-in-string) |
 | [0763-partition-labels](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0763-partition-labels) |
 | [0876-middle-of-the-linked-list](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0876-middle-of-the-linked-list) |
+| [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Binary Search
 |  |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0011-container-with-most-water) |
 | [0134-gas-station](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0134-gas-station) |
 | [0763-partition-labels](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0763-partition-labels) |
+| [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/2078-two-furthest-houses-with-different-colors) |
 ## Dynamic Programming
 |  |
@@ -269,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0739-daily-temperatures) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1544-make-the-string-great) |
+| [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 ## Design
 |  |
 | ------- |
@@ -453,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0022-generate-parentheses) |
+| [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 ## Backtracking
 |  |
 | ------- |
