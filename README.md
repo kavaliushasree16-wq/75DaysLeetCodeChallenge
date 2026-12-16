@@ -394,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0572-subtree-of-another-tree) |
 | [0733-flood-fill](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0733-flood-fill) |
+| [0785-is-graph-bipartite](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -404,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0226-invert-binary-tree) |
 | [0463-island-perimeter](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0463-island-perimeter) |
 | [0733-flood-fill](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0733-flood-fill) |
+| [0785-is-graph-bipartite](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
 ## Binary Tree
 |  |
 | ------- |
@@ -432,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0200-number-of-islands) |
+| [0785-is-graph-bipartite](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
 ## Quicksort
 |  |
 | ------- |
@@ -479,4 +482,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1683-invalid-tweets](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1683-invalid-tweets) |
+## Graph Theory
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
