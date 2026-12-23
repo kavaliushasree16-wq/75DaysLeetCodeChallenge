@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0904-fruit-into-baskets) |
 | [0997-find-the-town-judge](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0997-find-the-town-judge) |
 | [1004-max-consecutive-ones-iii](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1004-max-consecutive-ones-iii) |
+| [1020-number-of-enclaves](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1020-number-of-enclaves) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -345,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0463-island-perimeter](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0463-island-perimeter) |
 | [0733-flood-fill](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0733-flood-fill) |
 | [0867-transpose-matrix](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0867-transpose-matrix) |
+| [1020-number-of-enclaves](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1020-number-of-enclaves) |
 | [1572-matrix-diagonal-sum](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1672-richest-customer-wealth) |
 | [1706-where-will-the-ball-fall](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1706-where-will-the-ball-fall) |
@@ -399,6 +401,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0841-keys-and-rooms) |
+| [1020-number-of-enclaves](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1020-number-of-enclaves) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -412,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0841-keys-and-rooms) |
+| [1020-number-of-enclaves](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1020-number-of-enclaves) |
 ## Binary Tree
 |  |
 | ------- |
@@ -442,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
+| [1020-number-of-enclaves](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1020-number-of-enclaves) |
 ## Quicksort
 |  |
 | ------- |
