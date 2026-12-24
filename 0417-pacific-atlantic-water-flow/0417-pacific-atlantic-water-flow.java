@@ -15,31 +15,31 @@ class Solution {
         boolean[][] pacific = new boolean[m][n];
         boolean[][] atlantic = new boolean[m][n];
 
-        // Pacific DFS
-        for(int col = 0; col < n; col++) {
-            dfs(0, col, heights, pacific);
+        // Pacific: Top and Left
+        for (int i = 0; i < m; i++) {
+            dfs(heights, i, 0, pacific);
         }
 
-        for(int row = 0; row < m; row++) {
-            dfs(row, 0, heights, pacific);
+        for (int j = 0; j < n; j++) {
+            dfs(heights, 0, j, pacific);
         }
 
-        // Atlantic DFS
-        for(int col = 0; col < n; col++) {
-            dfs(m - 1, col, heights, atlantic);
+        // Atlantic: Bottom and Right
+        for (int i = 0; i < m; i++) {
+            dfs(heights, i, n - 1, atlantic);
         }
 
-        for(int row = 0; row < m; row++) {
-            dfs(row, n - 1, heights, atlantic);
+        for (int j = 0; j < n; j++) {
+            dfs(heights, m - 1, j, atlantic);
         }
 
         // Find common cells
         List<List<Integer>> result = new ArrayList<>();
 
-        for(int i = 0; i < m; i++) {
-            for(int j = 0; j < n; j++) {
+        for (int i = 0; i < m; i++) {
+            for (int j = 0; j < n; j++) {
 
-                if(pacific[i][j] && atlantic[i][j]) {
+                if (pacific[i][j] && atlantic[i][j]) {
                     result.add(Arrays.asList(i, j));
                 }
             }
@@ -48,26 +48,31 @@ class Solution {
         return result;
     }
 
-    void dfs(int r, int c, int[][] heights, boolean[][] visited) {
+    void dfs(int[][] heights, int r, int c,
+             boolean[][] visited) {
+
+        int m = heights.length;
+        int n = heights[0].length;
+
+        if (r < 0 || c < 0 || r >= m || c >= n)
+            return;
+
+        if (visited[r][c])
+            return;
 
         visited[r][c] = true;
 
-        for(int[] d : directions) {
+        for (int[] d : directions) {
 
             int nr = r + d[0];
             int nc = c + d[1];
 
-            if(nr < 0 || nc < 0 ||
-               nr >= heights.length || nc >= heights[0].length) {
-                continue;
-            }
+            if (nr >= 0 && nc >= 0 &&
+                nr < m && nc < n &&
+                !visited[nr][nc] &&
+                heights[nr][nc] >= heights[r][c]) {
 
-            if(visited[nr][nc]) {
-                continue;
-            }
-
-            if(heights[nr][nc] >= heights[r][c]) {
-                dfs(nr, nc, heights, visited);
+                dfs(heights, nr, nc, visited);
             }
         }
     }
