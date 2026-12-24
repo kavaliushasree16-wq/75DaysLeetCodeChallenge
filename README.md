@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1004-max-consecutive-ones-iii) |
 | [1020-number-of-enclaves](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1020-number-of-enclaves) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1252-cells-with-odd-values-in-a-matrix) |
+| [1254-number-of-closed-islands](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1254-number-of-closed-islands) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -350,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0733-flood-fill) |
 | [0867-transpose-matrix](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0867-transpose-matrix) |
 | [1020-number-of-enclaves](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1020-number-of-enclaves) |
+| [1254-number-of-closed-islands](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1254-number-of-closed-islands) |
 | [1572-matrix-diagonal-sum](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1672-richest-customer-wealth) |
 | [1706-where-will-the-ball-fall](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1706-where-will-the-ball-fall) |
@@ -409,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0841-keys-and-rooms) |
 | [1020-number-of-enclaves](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1020-number-of-enclaves) |
+| [1254-number-of-closed-islands](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1254-number-of-closed-islands) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -427,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0841-keys-and-rooms) |
 | [1020-number-of-enclaves](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1020-number-of-enclaves) |
+| [1254-number-of-closed-islands](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1254-number-of-closed-islands) |
 ## Binary Tree
 |  |
 | ------- |
@@ -459,6 +463,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0684-redundant-connection) |
 | [0785-is-graph-bipartite](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1020-number-of-enclaves) |
+| [1254-number-of-closed-islands](https://github.com/kavaliushasree16-wq/75DaysLeetCodeChallenge/tree/master/1254-number-of-closed-islands) |
 ## Quicksort
 |  |
 | ------- |
